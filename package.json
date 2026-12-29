@@ -1,0 +1,28 @@
+{
+  "name": "willdeep-translate",
+  "version": "0.4.0",
+  "description": "快译 · 使用 WillDeep 中的 AI 供应商、模型和 Magpie 路由组翻译文本",
+  "repository": "github:niuwoai/willdeep-plugin-translate",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "test": "vitest run --environment jsdom",
+    "install:local": "yarn build && willdeep plugin install ./dist --enable"
+  },
+  "dependencies": {
+    "lucide-react": "1.55.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/react": "16.3.3",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.4",
+    "esbuild": "0.28.2",
+    "jsdom": "26.1.0",
+    "typescript": "5.8.3",
+    "vitest": "4.1.12"
+  }
+}

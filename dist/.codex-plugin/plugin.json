@@ -1,0 +1,8 @@
+{
+  "name": "willdeep-translate",
+  "version": "0.4.0",
+  "interface": {
+    "displayName": "快译"
+  },
+  "description": "使用 Willdeep 已配置的 AI 供应商和模型翻译文本。"
+}

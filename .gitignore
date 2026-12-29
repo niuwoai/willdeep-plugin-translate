@@ -1,0 +1,8 @@
+node_modules/
+design-qa.md
+.translate-build-*/
+*.zip
+reports/
+.DS_Store
+.env*
+*.log

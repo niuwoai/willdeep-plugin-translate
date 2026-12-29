@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "permissions": [
+    "ai.chat",
+    "ai.magpie",
+    "clipboard.write"
+  ],
+  "contributes": {
+    "destinations": [
+      {
+        "id": "translate",
+        "titleKey": "translate.title",
+        "icon": "ui/languages.svg",
+        "mainPage": "translate.main",
+        "defaultPinned": true
+      }
+    ],
+    "pages": [
+      {
+        "id": "translate.main",
+        "runtime": "localWeb",
+        "entryPath": "ui/index.html"
+      }
+    ],
+    "commands": [
+      {
+        "id": "translate.open",
+        "titleKey": "translate.open",
+        "handler": {
+          "type": "navigate",
+          "destination": "translate"
+        }
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        "translate.open"
+      ]
+    }
+  }
+}
